@@ -10,16 +10,16 @@ Grab the latest from the [**Releases**](https://github.com/StudioLinked/Origin-R
 
 | Platform | File | Notes |
 |---|---|---|
-| **macOS** (Intel + Apple Silicon) | `Origin-0.1.0.pkg` | Signed & **Apple-notarized** |
-| **Windows** 10/11 (64-bit) | `Origin-0.1.0-Windows-Setup.exe` | Inno Setup installer |
+| **macOS** (Intel + Apple Silicon) | `Origin-0.1.1.pkg` | Signed & **Apple-notarized** |
+| **Windows** 10/11 (64-bit) | `Origin-0.1.1-Windows-Setup.exe` | Inno Setup installer |
 
 ## Install
 
-- **macOS** — open `Origin-0.1.0.pkg` and follow the installer. It installs the Audio Unit to
+- **macOS** — open `Origin-0.1.1.pkg` and follow the installer. It installs the Audio Unit to
   `/Library/Audio/Plug-Ins/Components`, the VST3 to `/Library/Audio/Plug-Ins/VST3`, and the
   Standalone app to `/Applications`. The package is notarized, so it opens with no Gatekeeper
   warnings. Re-scan plug-ins in your DAW if needed.
-- **Windows** — run `Origin-0.1.0-Windows-Setup.exe`. It installs the VST3 into the system
+- **Windows** — run `Origin-0.1.1-Windows-Setup.exe`. It installs the VST3 into the system
   VST3 folder (`C:\Program Files\Common Files\VST3`). The installer is unsigned, so Windows
   SmartScreen may show a prompt — choose **More info → Run anyway**.
 
